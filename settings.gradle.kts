@@ -24,4 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "pro1"
 include(":app")
- 
+include(":reloj")
