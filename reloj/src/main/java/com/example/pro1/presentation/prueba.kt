@@ -1,13 +1,12 @@
 package com.example.pro1.presentation
 
 import android.os.Bundle
-import android.activity.ComponetActivity
-import android.widget.TextView
+import androidx.activity.ComponentActivity
 import com.example.pro1.R
-class prueba {
-    override fun onCreate(savedInstanceState: Blunde?){
-        super.onCreate(savedInstanceState)
 
+class PruebaActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
         setContentView(R.layout.prueba)
     }
 }
